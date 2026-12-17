@@ -1,0 +1,19 @@
+; The lyre player from the academy. People are the only thing on the site with colour.
+h #3B4252  ; hair
+s #E5B8A4  ; skin
+t #B48EAD  ; tunic
+T #957491  ; tunic shade
+g #EBCB8B  ; hem
+G #F3E3BD  ; lyre
+n #966151  ; lyre arm
+k #2E3440  ; sandal
+
+..hhh...
+.hhss...
+.hsss...
+..ttt.G.
+.tttsGnG
+.ttttGGG
+.tttTss.
+.ggggTs.
+......k.

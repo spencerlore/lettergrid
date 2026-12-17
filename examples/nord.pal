@@ -1,0 +1,23 @@
+; The people palette from my site: Nord's Aurora, with skin and hair.
+; Use it with --palette to put colour on a white-scale sprite.
+k #2E3440  ; sandals, eyes
+s #E5B8A4  ; skin
+h #3B4252  ; hair
+w #ECEFF4  ; beards, white cloth
+c #D8DEE9  ; tablets, scrolls
+C #C8D0DE  ; stone in hand
+g #EBCB8B  ; aurora yellow
+G #F3E3BD  ; its highlight
+o #D08770  ; its shadow
+b #B48EAD  ; aurora purple
+B #C9AEC4  ; its highlight
+r #D08770  ; aurora orange
+R #BF616A  ; aurora red
+e #A3BE8C  ; aurora green
+E #8CA878  ; its shadow
+n #966151  ; staffs, spear shafts
+N #4C566A  ; their shadow
+t #B48EAD  ; tunic
+T #957491  ; tunic shade
+y #F3E3BD  ; light
+Y #EBCB8B  ; warm light
