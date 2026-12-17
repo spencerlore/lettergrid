@@ -1,0 +1,23 @@
+{
+  "name": "lettergrid",
+  "version": "0.1.0",
+  "description": "Pixel sprites kept as grids of letters, turned into PNG or SVG.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "bin": {
+    "lettergrid": "bin/lettergrid.js"
+  },
+  "files": [
+    "src",
+    "bin"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "Spencer Lore",
+  "license": "MIT"
+}
