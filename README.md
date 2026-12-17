@@ -3,15 +3,15 @@
 Pixel sprites kept as text. A sprite is a grid of letters, each letter is a colour, and `.` is
 empty. lettergrid reads those files and writes a PNG or an SVG, or draws the sprite in the terminal.
 
-This is how the pixel art on my site is stored, pulled out into its own tool. A sprite is a few
-lines in a text file, so I can change it in any editor and a diff shows exactly which pixels moved.
+I wrote it for the pixel art on an earlier version of my site. A sprite is a few lines in a
+text file, so I can change it in any editor and a diff shows exactly which pixels moved.
 
-![The owl emblem from my site](examples/out/owl.png)
+![An owl, drawn from a text file](examples/out/owl.png)
 
 ## The format
 
 ```
-; The lyre player from the academy.
+; A lyre player.
 h #3B4252  ; hair
 s #E5B8A4  ; skin
 t #B48EAD  ; tunic
