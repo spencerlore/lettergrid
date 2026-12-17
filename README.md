@@ -1,7 +1,7 @@
-# lettergrid
+# text-sprites
 
 Pixel sprites kept as text. A sprite is a grid of letters, each letter is a colour, and `.` is
-empty. lettergrid reads those files and writes a PNG or an SVG, or draws the sprite in the terminal.
+empty. text-sprites reads those files and writes a PNG or an SVG, or draws the sprite in the terminal.
 
 I wrote it for the pixel art on an earlier version of my site. A sprite is a few lines in a
 text file, so I can change it in any editor and a diff shows exactly which pixels moved.
@@ -43,18 +43,18 @@ between sprites, or for recolouring one.
 ## Use it
 
 It needs Node 20 or newer and nothing else. Clone it and run `npm link` in the folder to get
-the `lettergrid` command, or call `node bin/lettergrid.js` in its place.
+the `text-sprites` command, or call `node bin/text-sprites.js` in its place.
 
 ```
-lettergrid examples/lyrist.grid
+text-sprites examples/lyrist.grid
 ```
 
 With no output file the sprite is drawn in the terminal. To write a file:
 
 ```
-lettergrid examples/owl.grid -o owl.png --scale 12 --pad 2 --bg "#2E3440"
-lettergrid examples/cat.grid -o cat.svg --sheet --scale 16
-lettergrid examples/crab.grid -o crab.png --sheet --scale 16 --palette examples/nord.pal
+text-sprites examples/owl.grid -o owl.png --scale 12 --pad 2 --bg "#2E3440"
+text-sprites examples/cat.grid -o cat.svg --sheet --scale 16
+text-sprites examples/crab.grid -o crab.png --sheet --scale 16 --palette examples/nord.pal
 ```
 
 | Option | What it does |
@@ -76,7 +76,7 @@ From code:
 
 ```js
 import { readFileSync, writeFileSync } from 'node:fs';
-import { parse, flip, toPNG, toSVG } from 'lettergrid';
+import { parse, flip, toPNG, toSVG } from 'text-sprites';
 
 const { palette, frames } = parse(readFileSync('examples/cat.grid', 'utf8'));
 writeFileSync('cat.png', toPNG(flip(frames[0]), palette, { scale: 8 }));

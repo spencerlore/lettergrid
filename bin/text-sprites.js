@@ -3,7 +3,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { extname } from 'node:path';
 import { parse, parsePalette, flip, pad, sheet, toSVG, toPNG, toANSI } from '../src/index.js';
 
-const USAGE = `lettergrid <file.grid> [options]
+const USAGE = `text-sprites <file.grid> [options]
 
   -o, --out <file>    write a .png or .svg (without it the sprite is printed in the terminal)
   --scale <n>         size of one sprite pixel in the output, default 1
@@ -15,7 +15,7 @@ const USAGE = `lettergrid <file.grid> [options]
   --palette <file>    colours that replace the ones in the .grid file`;
 
 function fail(message) {
-  console.error(`lettergrid: ${message}`);
+  console.error(`text-sprites: ${message}`);
   process.exit(1);
 }
 

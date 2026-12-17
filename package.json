@@ -1,12 +1,12 @@
 {
-  "name": "lettergrid",
+  "name": "text-sprites",
   "version": "0.1.0",
   "description": "Pixel sprites kept as grids of letters, turned into PNG or SVG.",
   "type": "module",
   "main": "src/index.js",
   "exports": "./src/index.js",
   "bin": {
-    "lettergrid": "bin/lettergrid.js"
+    "text-sprites": "bin/text-sprites.js"
   },
   "files": [
     "src",

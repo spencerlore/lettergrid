@@ -7,10 +7,10 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
-const run = (...args) => spawnSync(process.execPath, [join(root, 'bin/lettergrid.js'), ...args], { cwd: root, encoding: 'utf8' });
+const run = (...args) => spawnSync(process.execPath, [join(root, 'bin/text-sprites.js'), ...args], { cwd: root, encoding: 'utf8' });
 
 test('writes a png and an svg', t => {
-  const dir = mkdtempSync(join(tmpdir(), 'lettergrid-'));
+  const dir = mkdtempSync(join(tmpdir(), 'text-sprites-'));
   t.after(() => rmSync(dir, { recursive: true }));
 
   const png = join(dir, 'owl.png');
@@ -47,6 +47,6 @@ test('fails with a message, not a stack trace', () => {
   for (const args of [['missing.grid'], ['examples/cat.grid', '--frame', '3'], ['examples/cat.grid', '-o', 'cat.gif'], ['examples/cat.grid', '--scale', '0'], ['examples/cat.grid', '--nope']]) {
     const out = run(...args);
     assert.equal(out.status, 1, args.join(' '));
-    assert.match(out.stderr, /^lettergrid: .+\n$/);
+    assert.match(out.stderr, /^text-sprites: .+\n$/);
   }
 });
